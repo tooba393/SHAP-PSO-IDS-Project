@@ -10,4 +10,4 @@ It includes:
 - SHAP analysis for feature importance and explainability
 - Base model performance Implementation and visualizations
 
-[Read the full paper here](https://drive.google.com/drive/my-drive?dmr=1&ec=wgc-drive-hero-goto)
+[Read the full paper here](https://drive.google.com/file/d/1_4Zy6pdOKYWSNrPc_xaGSMe72fTZWMMZ/view?usp=sharing)
